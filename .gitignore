@@ -1,0 +1,17 @@
+# Build & IDE
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+
+# Sensitive configuration & credentials
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+**/appsettings.Development.json
+appsettings.*.local.json
+firebase-service-account.json
+**/firebase-service-account.json

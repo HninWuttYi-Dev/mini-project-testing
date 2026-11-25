@@ -1,0 +1,34 @@
+@HostAddress = http://localhost:5286
+
+### Send Email Notification
+POST {{HostAddress}}/api/notification/send
+Content-Type: application/json
+
+{
+  "type": "Email",
+  "to": "user@example.com",
+  "subject": "Welcome!",
+  "body": "Hello from FlexibleNotificationService via Email."
+}
+
+### Send SMS Notification
+POST {{HostAddress}}/api/notification/send
+Content-Type: application/json
+
+{
+  "type": "Sms",
+  "to": "+959123456789",
+  "subject": "",
+  "body": "Your OTP code is 123456."
+}
+
+### Send Firebase Push Notification
+POST {{HostAddress}}/api/notification/send
+Content-Type: application/json
+
+{
+  "type": "Firebase",
+  "to": "device-token-abc-123",
+  "subject": "New Alert",
+  "body": "You have a new message."
+}
