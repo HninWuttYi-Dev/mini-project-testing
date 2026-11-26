@@ -1,8 +1,15 @@
 {
   "version": 1,
   "mode": "single",
-  "single": "Experiments.FlexibleNotificationService/Experiments.FlexibleNotificationService.csproj",
+  "single": "Experiments.Logging/Experiments.Logging.csproj",
   "projects": [
+    {
+      "project": "Experiments.Logging/Experiments.Logging.csproj",
+      "action": "debug",
+      "framework": "net10.0",
+      "profile": "http",
+      "openBrowser": true
+    },
     {
       "project": "Experiments.FlexibleNotificationService/Experiments.FlexibleNotificationService.csproj",
       "action": "debug",

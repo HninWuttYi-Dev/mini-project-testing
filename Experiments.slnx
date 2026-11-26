@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Experiments.FlexibleNotificationService/Experiments.FlexibleNotificationService.csproj" />
+  <Project Path="Experiments.Logging/Experiments.Logging.csproj" />
 </Solution>
