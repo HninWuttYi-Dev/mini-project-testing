@@ -1,0 +1,6 @@
+@Experiments.AuditLog_HostAddress = http://localhost:5035
+
+GET {{Experiments.AuditLog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

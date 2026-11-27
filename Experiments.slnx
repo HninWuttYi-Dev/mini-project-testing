@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="Experiments.AuditLog/Experiments.AuditLog.csproj" />
+  
+  <Project Path="Experiments.Database/Experiments.Database.csproj" />
   <Project Path="Experiments.FlexibleNotificationService/Experiments.FlexibleNotificationService.csproj" />
   <Project Path="Experiments.Logging/Experiments.Logging.csproj" />
 </Solution>
