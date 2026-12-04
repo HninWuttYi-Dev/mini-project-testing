@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Experiments.AuditLog/Experiments.AuditLog.csproj" />
+  <Project Path="Experiments.ClosedXML/Experiments.ClosedXML.csproj" />
   
   <Project Path="Experiments.Database/Experiments.Database.csproj" />
   <Project Path="Experiments.FlexibleNotificationService/Experiments.FlexibleNotificationService.csproj" />

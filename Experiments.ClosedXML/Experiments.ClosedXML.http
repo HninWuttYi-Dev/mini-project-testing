@@ -1,0 +1,6 @@
+@Experiments.ClosedXML_HostAddress = http://localhost:5272
+
+GET {{Experiments.ClosedXML_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

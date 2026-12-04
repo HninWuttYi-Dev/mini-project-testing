@@ -1,24 +1,17 @@
 {
   "version": 1,
   "mode": "single",
-  "single": "Experiments.AuditLog/Experiments.AuditLog.csproj",
+  "single": "Experiments.ClosedXML/Experiments.ClosedXML.csproj",
   "projects": [
     {
+      "project": "Experiments.ClosedXML/Experiments.ClosedXML.csproj",
+      "action": "debug",
+      "framework": "net10.0",
+      "profile": "http",
+      "openBrowser": true
+    },
+    {
       "project": "Experiments.AuditLog/Experiments.AuditLog.csproj",
-      "action": "debug",
-      "framework": "net10.0",
-      "profile": "http",
-      "openBrowser": true
-    },
-    {
-      "project": "Experiments.Logging/Experiments.Logging.csproj",
-      "action": "debug",
-      "framework": "net10.0",
-      "profile": "http",
-      "openBrowser": true
-    },
-    {
-      "project": "Experiments.FlexibleNotificationService/Experiments.FlexibleNotificationService.csproj",
       "action": "debug",
       "framework": "net10.0",
       "profile": "http",
@@ -30,6 +23,20 @@
       "framework": "net10.0",
       "profile": "",
       "openBrowser": false
+    },
+    {
+      "project": "Experiments.FlexibleNotificationService/Experiments.FlexibleNotificationService.csproj",
+      "action": "debug",
+      "framework": "net10.0",
+      "profile": "http",
+      "openBrowser": true
+    },
+    {
+      "project": "Experiments.Logging/Experiments.Logging.csproj",
+      "action": "debug",
+      "framework": "net10.0",
+      "profile": "http",
+      "openBrowser": true
     }
   ]
 }
